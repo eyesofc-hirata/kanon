@@ -9,10 +9,24 @@
   var isLive = cfg.status === "live";
 
   /* ---------- 配信開始日 ---------- */
+  function formatReleaseDate(value) {
+    var m = String(value || "").match(/^(\d{4})-(\d{1,2})-(\d{1,2})$/);
+    if (!m) return { long: value || "", short: value || "" };
+    var y = +m[1], mo = +m[2], d = +m[3];
+    var wd = "日月火水木金土".charAt(new Date(y, mo - 1, d).getDay());
+    return {
+      long: y + "年" + mo + "月" + d + "日（" + wd + "）",
+      short: mo + "." + d,
+    };
+  }
+
   function applyReleaseDate() {
-    var date = cfg.releaseDate || "";
+    var date = formatReleaseDate(cfg.releaseDate);
     document.querySelectorAll('[data-bind="releaseDate"]').forEach(function (el) {
-      el.textContent = date;
+      el.textContent = date.long;
+    });
+    document.querySelectorAll('[data-bind="releaseDateShort"]').forEach(function (el) {
+      el.textContent = date.short;
     });
   }
 
@@ -25,7 +39,7 @@
         a.href = url;
         return;
       }
-      // 配信中でもURL未設定のストアは押せない表示にする
+      // 配信中でもURL未設定のストアは押せない表示にする（「リンク準備中」）
       var item = document.createElement("div");
       item.className = "store store--disabled";
       item.setAttribute("aria-disabled", "true");
@@ -33,7 +47,7 @@
       var go = item.querySelector(".store__go");
       if (go) {
         go.className = "store__badge";
-        go.textContent = "近日配信";
+        go.textContent = "リンク準備中";
       }
       a.replaceWith(item);
     });

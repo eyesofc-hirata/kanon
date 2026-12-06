@@ -13,10 +13,12 @@ window.RELEASE = {
   status: "teaser",
 
   /*
-   * 配信開始日（表示用の文字列。例 "2026.12.20"）
-   * 空のときは「未定」扱いになります。
+   * 配信開始日。"YYYY-MM-DD" で書くと、自動で次のように表示されます。
+   *   長い表記 … 2026年12月7日（月）（ヒーローの補足文・配信リンクの説明文）
+   *   短い表記 … 12.7（ヒーローのバッジ・流れるテキスト帯・ストアボタン）
+   * それ以外の書き方の文字列は、そのまま表示します。空のときは「未定」扱いになります。
    */
-  releaseDate: "",
+  releaseDate: "2026-12-07",
 
   /*
    * 各ストアのURL（配信中のときにボタンのリンク先になります）
@@ -45,6 +47,7 @@ window.RELEASE = {
     // 30秒リリックビデオ：完成までは src を空にしておくと、セクションごと非表示になります。
     //   完成したら src（と poster）を入れると、配信状態に関係なくすぐ表示されます。
     lyric30s:     { src: "", poster: "", showFrom: "teaser" },
+    lyricFull:    { src: "assets/video/lyric-full.mp4", poster: "assets/images/lyric-full-poster.png", showFrom: "teaser" },
     natsukaze15s: { src: "assets/video/natsukaze-15s.mp4",    poster: "assets/images/natsukaze-15s-poster.jpg",    showFrom: "teaser" },
     mirai15s:     { src: "assets/video/mirai-letter-15s.mp4", poster: "assets/images/mirai-letter-15s-poster.jpg", showFrom: "teaser" },
   },

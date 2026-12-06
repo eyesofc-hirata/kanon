@@ -569,6 +569,13 @@ html.menu-open { overflow: hidden; }
 .mv { padding-top: 56px; padding-bottom: 8px; scroll-margin-top: var(--anchor-offset); }
 .mv[hidden] + .track--01 { margin-top: 0; }  /* 非表示中は帯の直後に TRACK 01 を続ける */
 .mv .section-title { margin-bottom: 18px; }
+/* 動画の向きは枠の data-orientation 属性で切り替え
+     data-orientation="portrait"  … 縦長動画。641px 以下は枠も 9:16 にしてコンテンツ幅いっぱいに表示（PC は 16:9 枠のまま）
+     data-orientation="landscape" … 横長動画（属性なしと同じ）。スマホでも 16:9 枠 */
+@media (max-width: 641px) {
+  .video-frame--wide[data-orientation="portrait"] { aspect-ratio: 9 / 16; }
+  .video-frame--wide[data-orientation="portrait"] > video { object-fit: cover; }
+}
 
 /* ============================================================
    4-5. TRACK
