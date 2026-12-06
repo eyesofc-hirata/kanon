@@ -564,7 +564,7 @@ html.menu-open { overflow: hidden; }
 .video-ph__sub { font-size: 11.5px; line-height: 1.6; }
 
 /* ============================================================
-   3. 30秒リリックビデオ
+   3. トレーラー
    ============================================================ */
 .mv { padding-top: 56px; padding-bottom: 8px; scroll-margin-top: var(--anchor-offset); }
 .mv[hidden] + .track--01 { margin-top: 0; }  /* 非表示中は帯の直後に TRACK 01 を続ける */

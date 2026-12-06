@@ -104,13 +104,13 @@
   </header>
 
   <!-- ================= ページ内メニュー ================= -->
-  <!-- 非表示中のセクション（30秒リリックビデオなど）へのリンクは、JS で自動的に隠れます -->
+  <!-- 非表示中のセクション（動画が未設定のトレーラーなど）へのリンクは、JS で自動的に隠れます -->
   <nav class="site-menu" id="site-menu" aria-label="ページ内メニュー">
     <div class="site-menu__inner">
       <p class="site-menu__title">Kanon</p>
       <p class="site-menu__sub">ナツカゼ ／ 未来への手紙</p>
       <ul class="site-menu__list">
-        <li hidden><a href="#lyric-video"><span class="site-menu__en">LYRIC VIDEO</span><span class="site-menu__ja">リリックビデオ</span></a></li>
+        <li hidden><a href="#trailer"><span class="site-menu__en">TRAILER</span><span class="site-menu__ja">トレーラー</span></a></li>
         <li><a href="#track-natsukaze"><span class="site-menu__en">TRACK 01</span><span class="site-menu__ja">ナツカゼ</span></a></li>
         <li><a href="#track-mirai"><span class="site-menu__en">TRACK 02</span><span class="site-menu__ja">未来への手紙</span></a></li>
         <li><a href="#listen"><span class="site-menu__en">STREAMING</span><span class="site-menu__ja">配信リンク</span></a></li>
@@ -130,17 +130,16 @@
       </div>
     </div>
 
-    <!-- ================= リリックビデオ（縦長。641px 以下は 9:16 枠で幅いっぱい） ================= -->
-    <!-- 完成までは非表示。config.js の videos.lyric30s.src を入れると表示されます -->
-    <section class="container mv" id="lyric-video" aria-labelledby="mv-h" hidden>
-      <p class="eyebrow">LYRIC VIDEO</p>
-      <h2 class="section-title" id="mv-h">リリックビデオ</h2>
-      <!-- 1分版（フル）を足すときは、この .video-frame をコピーして data-video="lyricFull" にし、config.js にも lyricFull を追加 -->
+    <!-- ================= トレーラー（告知映像） ================= -->
+    <!-- config.js の videos.trailer.src が空のあいだはセクションごと非表示（メニュー項目も自動で隠れます） -->
+    <section class="container mv" id="trailer" aria-labelledby="mv-h" hidden>
+      <p class="eyebrow">TRAILER</p>
+      <h2 class="section-title" id="mv-h">トレーラー</h2>
       <!-- data-orientation：縦長動画は "portrait"（641px 以下で 9:16 枠）、横長動画は "landscape"（どの幅でも 16:9 枠） -->
-      <div class="video-frame video-frame--wide" data-video="lyricFull" data-orientation="portrait" data-video-title="Kanon リリックビデオ">
+      <div class="video-frame video-frame--wide" data-video="trailer" data-orientation="portrait" data-video-title="Kanon「ナツカゼ / 未来への手紙」トレーラー">
         <div class="video-ph">
           <span class="play-btn play-btn--lg" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></span>
-          <p class="video-ph__title"><span data-show="teaser">配信日に公開予定</span><span data-show="live">リリックビデオ 公開中</span></p>
+          <p class="video-ph__title"><span data-show="teaser">配信日に公開予定</span><span data-show="live">トレーラー 公開中</span></p>
         </div>
       </div>
     </section>

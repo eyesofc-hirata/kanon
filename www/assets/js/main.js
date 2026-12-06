@@ -121,7 +121,7 @@
 
       frame.appendChild(createPlayer(conf, frame.getAttribute("data-video-title")));
       frame.classList.add("is-ready");
-      // 非表示にしてあるセクション（30秒リリックビデオなど）は、動画が入ったら表示する
+      // 非表示にしてあるセクション（トレーラーなど）は、動画が入ったら表示する
       var hiddenSection = frame.closest("section[hidden]");
       if (hiddenSection) hiddenSection.hidden = false;
       var scope = frame.closest("[data-video-scope]");
@@ -136,7 +136,7 @@
     var menu = document.getElementById("site-menu");
     if (!btn || !menu) return;
 
-    // 表示されていないセクションへのリンクは隠す（30秒リリックビデオ公開前など）
+    // 表示されていないセクションへのリンクは隠す（トレーラーの動画が未設定のときなど）
     menu.querySelectorAll('a[href^="#"]').forEach(function (a) {
       var target = document.getElementById(a.getAttribute("href").slice(1));
       var li = a.closest("li");

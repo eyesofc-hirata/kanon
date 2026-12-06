@@ -40,14 +40,11 @@ window.RELEASE = {
    *              "live"   = 配信中になってから表示
    *
    *   src が空、または showFrom の条件を満たさないときは、プレースホルダーを表示します。
-   *   ※ 1分版（フル）を足すときは、ここに lyricFull を追加し、
-   *     index.html の 30秒リリックビデオ枠をコピーして data-video="lyricFull" にしてください。
    */
   videos: {
-    // 30秒リリックビデオ：完成までは src を空にしておくと、セクションごと非表示になります。
-    //   完成したら src（と poster）を入れると、配信状態に関係なくすぐ表示されます。
-    lyric30s:     { src: "", poster: "", showFrom: "teaser" },
-    lyricFull:    { src: "assets/video/lyric-full.mp4", poster: "assets/images/lyric-full-poster.png", showFrom: "teaser" },
+    // トレーラー（告知映像）：src を空にするとセクションごと非表示になります。
+    //   縦長／横長は index.html の data-orientation（"portrait" / "landscape"）で切り替えます。
+    trailer:      { src: "assets/video/lyric-full.mp4", poster: "assets/images/lyric-full-poster.png", showFrom: "teaser" },
     natsukaze15s: { src: "assets/video/natsukaze-15s.mp4",    poster: "assets/images/natsukaze-15s-poster.jpg",    showFrom: "teaser" },
     mirai15s:     { src: "assets/video/mirai-letter-15s.mp4", poster: "assets/images/mirai-letter-15s-poster.jpg", showFrom: "teaser" },
   },
