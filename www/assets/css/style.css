@@ -90,7 +90,6 @@ html[data-has-date] [data-date="none"],
   letter-spacing: .24em;
   color: var(--sky-text);
 }
-.eyebrow--sun { color: var(--sun); text-align: center; }
 
 .section-title {
   margin: 2px 0 20px;
@@ -741,81 +740,6 @@ html.menu-open { overflow: hidden; }
 .track--02 .credits__head span,
 .track--02 .credits dt { color: var(--mirai-soft); }
 .track--02 .credits dd { color: var(--mirai-ink); }
-
-/* ============================================================
-   6. 配信リンク
-   ============================================================ */
-.stream {
-  background: var(--navy);
-  color: var(--on-navy);
-  padding: 64px 0 66px;
-  scroll-margin-top: var(--anchor-offset);
-}
-.stream__title {
-  margin: 2px 0 8px;
-  font-family: var(--font-head);
-  font-weight: 900;
-  font-size: 26px;
-  text-align: center;
-  color: #ffffff;
-}
-.stream__desc {
-  margin: 0 0 28px;
-  text-align: center;
-  font-size: 13.5px;
-  color: rgba(234,244,251,.8);
-}
-.stores {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-  gap: 12px;
-}
-.store {
-  display: flex;
-  align-items: center;
-  gap: 14px;
-  min-height: 64px;
-  padding: 12px 18px;
-  border-radius: 16px;
-  text-decoration: none;
-}
-.store__icon {
-  width: 40px;
-  height: 40px;
-  flex: none;
-  border-radius: 12px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-.store__name { font-weight: 700; font-size: 15.5px; }
-
-.store--disabled {
-  background: rgba(255,255,255,.06);
-  border: 1px dashed rgba(234,244,251,.3);
-  cursor: not-allowed;
-}
-.store--disabled .store__icon { background: rgba(255,255,255,.1); color: var(--on-navy); }
-.store--disabled .store__name { color: #ffffff; }
-.store__badge {
-  margin-left: auto;
-  font-size: 11.5px;
-  line-height: 1.6;
-  padding: 3px 10px;
-  border-radius: 999px;
-  background: rgba(242,179,61,.18);
-  color: #ffd98c;
-}
-
-.store--live {
-  background: #ffffff;
-  color: var(--navy);
-  box-shadow: 0 10px 24px rgba(0,0,0,.18);
-  transition: transform .2s ease, box-shadow .2s ease;
-}
-.store--live:hover { transform: translateY(-2px); box-shadow: 0 14px 28px rgba(0,0,0,.24); }
-.store--live .store__icon { background: #e8f2f8; color: var(--sky-deep); }
-.store__go { margin-left: auto; font-size: 13px; font-weight: 700; color: var(--sky-deep); }
 
 /* ============================================================
    7-9. 下部セクション

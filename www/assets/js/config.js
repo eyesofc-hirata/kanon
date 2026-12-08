@@ -10,7 +10,7 @@ window.RELEASE = {
    *   "teaser" … ティザー期（近日配信）※公開時はこちら
    *   "live"   … 配信中
    */
-  status: "teaser",
+  status: "live",
 
   /*
    * 配信開始日。"YYYY-MM-DD" で書くと、自動で次のように表示されます。
@@ -19,17 +19,6 @@ window.RELEASE = {
    * それ以外の書き方の文字列は、そのまま表示します。空のときは「未定」扱いになります。
    */
   releaseDate: "2026-12-07",
-
-  /*
-   * 各ストアのURL（配信中のときにボタンのリンク先になります）
-   * 配信中でもURLが空のストアは押せない表示のままになります。
-   */
-  stores: {
-    spotify: "",
-    appleMusic: "",
-    lineMusic: "",
-    youtubeMusic: "",
-  },
 
   /*
    * 動画
@@ -52,8 +41,7 @@ window.RELEASE = {
   /*
    * GA4 の測定ID（例 "G-XXXXXXXXXX"）。空なら計測タグは読み込みません。
    * 計測するイベント：
-   *   store_click  … ストアボタン（store: ストア名）
-   *   listen_click … 「この曲を聴く」（track: 曲名）
+   *   listen_click … 「この曲を聴く」（track: 曲名）※まとめページへの遷移
    *   sns_click    … SNSカード（sns: サービス名）
    */
   ga4Id: "",

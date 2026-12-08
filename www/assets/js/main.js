@@ -30,29 +30,6 @@
     });
   }
 
-  /* ---------- ストアボタン（配信中） ---------- */
-  function applyStores() {
-    var stores = cfg.stores || {};
-    document.querySelectorAll("a[data-store]").forEach(function (a) {
-      var url = stores[a.getAttribute("data-store")];
-      if (url) {
-        a.href = url;
-        return;
-      }
-      // 配信中でもURL未設定のストアは押せない表示にする（「リンク準備中」）
-      var item = document.createElement("div");
-      item.className = "store store--disabled";
-      item.setAttribute("aria-disabled", "true");
-      item.innerHTML = a.innerHTML;
-      var go = item.querySelector(".store__go");
-      if (go) {
-        go.className = "store__badge";
-        go.textContent = "リンク準備中";
-      }
-      a.replaceWith(item);
-    });
-  }
-
   /* ---------- 動画 ---------- */
   function youtubeId(src) {
     var m = String(src).match(
@@ -227,7 +204,6 @@
 
   function init() {
     applyReleaseDate();
-    if (isLive) applyStores();
     applyVideos();
     setupMenu(); // 動画の有無でセクションの表示が決まったあとに実行
     setupAnalytics();

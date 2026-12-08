@@ -113,7 +113,6 @@
         <li hidden><a href="#trailer"><span class="site-menu__en">TRAILER</span><span class="site-menu__ja">トレーラー</span></a></li>
         <li><a href="#track-natsukaze"><span class="site-menu__en">TRACK 01</span><span class="site-menu__ja">ナツカゼ</span></a></li>
         <li><a href="#track-mirai"><span class="site-menu__en">TRACK 02</span><span class="site-menu__ja">未来への手紙</span></a></li>
-        <li><a href="#listen"><span class="site-menu__en">STREAMING</span><span class="site-menu__ja">配信リンク</span></a></li>
         <li><a href="#movie"><span class="site-menu__en">MOVIE &amp; SNS</span><span class="site-menu__ja">動画・SNS</span></a></li>
         <li><a href="#profile"><span class="site-menu__en">PROFILE</span><span class="site-menu__ja">アーティスト紹介</span></a></li>
         <li><a href="#about"><span class="site-menu__en">ABOUT</span><span class="site-menu__ja">POPVALUE RECORDSについて</span></a></li>
@@ -181,7 +180,7 @@
           <div class="track__media-body">
             <p class="track__media-label">リリック動画</p>
             <p class="track__media-note"><span data-video-when="off">近日公開</span><span data-video-when="on">公開中</span> ／ 続きは配信で</p>
-            <a class="btn btn--navy" href="#listen" data-ga-event="listen_click" data-ga-track="ナツカゼ">この曲を聴く →</a>
+            <a class="btn btn--navy" href="https://big-up.style/I9AwjUN1Du" target="_blank" rel="noopener" aria-label="ナツカゼを配信サービスで聴く（別ウィンドウで開きます）" data-ga-event="listen_click" data-ga-track="ナツカゼ">この曲を聴く →</a>
           </div>
         </div>
 
@@ -236,7 +235,7 @@
           <div class="track__media-body">
             <p class="track__media-label">リリック動画</p>
             <p class="track__media-note"><span data-video-when="off">近日公開</span><span data-video-when="on">公開中</span> ／ 続きは配信で</p>
-            <a class="btn btn--dusk" href="#listen" data-ga-event="listen_click" data-ga-track="未来への手紙">この曲を聴く →</a>
+            <a class="btn btn--dusk" href="https://big-up.style/0lcXDsuW5v" target="_blank" rel="noopener" aria-label="未来への手紙を配信サービスで聴く（別ウィンドウで開きます）" data-ga-event="listen_click" data-ga-track="未来への手紙">この曲を聴く →</a>
           </div>
         </div>
 
@@ -247,63 +246,6 @@
             <div><dt>作詞・作曲・編曲、演奏、プロデュース、録音・ミックス・マスタリング</dt><dd>中藤世以</dd></div>
           </dl>
         </div>
-      </div>
-    </section>
-
-    <!-- ================= 配信リンク ================= -->
-    <section class="stream" id="listen" aria-labelledby="stream-h">
-      <div class="container">
-        <p class="eyebrow eyebrow--sun">STREAMING</p>
-        <h2 class="stream__title" id="stream-h">配信リンク</h2>
-        <p class="stream__desc"><span data-show="teaser"><span data-date="set"><span data-bind="releaseDate"></span>の</span>配信開始後、このページから各ストアで聴けるようになります。</span><span data-show="live">各ストアで配信中です。お好きなサービスでお聴きください。</span></p>
-
-        <!-- ティザー期：押せないボタン -->
-        <ul class="stores" data-show="teaser">
-          <li class="store store--disabled" aria-disabled="true">
-            <span class="store__icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M10 9l5 3-5 3z" fill="currentColor" stroke="none"/></svg></span>
-            <span class="store__name">Spotify</span><span class="store__badge"><span data-date="none">近日配信</span><span data-date="set"><span data-bind="releaseDateShort"></span> 配信開始</span></span>
-          </li>
-          <li class="store store--disabled" aria-disabled="true">
-            <span class="store__icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M9 18V6l10-2v11.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="16.5" cy="15.5" r="2.5"/></svg></span>
-            <span class="store__name">Apple Music</span><span class="store__badge"><span data-date="none">近日配信</span><span data-date="set"><span data-bind="releaseDateShort"></span> 配信開始</span></span>
-          </li>
-          <li class="store store--disabled" aria-disabled="true">
-            <span class="store__icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z" stroke-linejoin="round"/></svg></span>
-            <span class="store__name">LINE MUSIC</span><span class="store__badge"><span data-date="none">近日配信</span><span data-date="set"><span data-bind="releaseDateShort"></span> 配信開始</span></span>
-          </li>
-          <li class="store store--disabled" aria-disabled="true">
-            <span class="store__icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="6" width="18" height="12" rx="3"/><path d="M10.5 9.8l4.5 2.2-4.5 2.2z" fill="currentColor" stroke="none"/></svg></span>
-            <span class="store__name">YouTube Music</span><span class="store__badge"><span data-date="none">近日配信</span><span data-date="set"><span data-bind="releaseDateShort"></span> 配信開始</span></span>
-          </li>
-        </ul>
-
-        <!-- 配信中：リンク先は config.js の stores から自動で入ります -->
-        <ul class="stores" data-show="live">
-          <li>
-            <a class="store store--live" data-store="spotify" href="#" target="_blank" rel="noopener" data-ga-event="store_click" data-ga-store="Spotify">
-              <span class="store__icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M10 9l5 3-5 3z" fill="currentColor" stroke="none"/></svg></span>
-              <span class="store__name">Spotify</span><span class="store__go">聴く →</span>
-            </a>
-          </li>
-          <li>
-            <a class="store store--live" data-store="appleMusic" href="#" target="_blank" rel="noopener" data-ga-event="store_click" data-ga-store="Apple Music">
-              <span class="store__icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M9 18V6l10-2v11.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="16.5" cy="15.5" r="2.5"/></svg></span>
-              <span class="store__name">Apple Music</span><span class="store__go">聴く →</span>
-            </a>
-          </li>
-          <li>
-            <a class="store store--live" data-store="lineMusic" href="#" target="_blank" rel="noopener" data-ga-event="store_click" data-ga-store="LINE MUSIC">
-              <span class="store__icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z" stroke-linejoin="round"/></svg></span>
-              <span class="store__name">LINE MUSIC</span><span class="store__go">聴く →</span>
-            </a>
-          </li>
-          <li>
-            <a class="store store--live" data-store="youtubeMusic" href="#" target="_blank" rel="noopener" data-ga-event="store_click" data-ga-store="YouTube Music">
-              <span class="store__icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="6" width="18" height="12" rx="3"/><path d="M10.5 9.8l4.5 2.2-4.5 2.2z" fill="currentColor" stroke="none"/></svg></span>
-              <span class="store__name">YouTube Music</span><span class="store__go">聴く →</span>
-            </a>
-          </li>
-        </ul>
       </div>
     </section>
 
